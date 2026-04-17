@@ -1,0 +1,44 @@
+Week 03 - YOLO Training Metrics Guide
+
+How to read key metrics:
+
+1. Precision
+- Meaning: Out of all predicted positives, how many were correct.
+- Formula: TP / (TP + FP)
+- Higher is better.
+
+2. Recall
+- Meaning: Out of all actual positives, how many were detected.
+- Formula: TP / (TP + FN)
+- Higher is better.
+
+3. mAP@0.5
+- Meaning: Mean Average Precision using IoU threshold = 0.5.
+- Useful for a quick quality check.
+- Higher is better.
+
+4. mAP@0.5:0.95
+- Meaning: Mean AP averaged over IoU thresholds 0.5 to 0.95 (step 0.05).
+- Stricter and more realistic than only mAP@0.5.
+- Higher is better.
+
+Actual run summary (from runs/detect/train/results.csv):
+
+Run Name: runs/detect/train
+Epochs: 5
+
+Final Metrics:
+Precision: 0.5534
+Recall: 0.8500
+mAP@0.5: 0.8486
+mAP@0.5:0.95: 0.6297
+
+How to post relevant metrics in your report:
+- Mention run path: runs/detect/train
+- Add a snapshot of results.png
+- Include the 4 final metrics above with one-line interpretation
+- Example interpretation: "High recall and strong mAP@0.5 show good detection coverage on this small dataset, while mAP@0.5:0.95 indicates moderate localization quality under stricter IoU thresholds."
+
+Where to find these values:
+- runs/detect/train/results.csv
+- runs/detect/train/results.png
