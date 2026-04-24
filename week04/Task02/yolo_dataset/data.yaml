@@ -1,0 +1,5 @@
+path: C:/Users/manoh/OneDrive/Desktop/AIML-INTERNSHIP/week04/Task02/yolo_dataset
+train: images/train
+val: images/val
+names:
+  0: car
