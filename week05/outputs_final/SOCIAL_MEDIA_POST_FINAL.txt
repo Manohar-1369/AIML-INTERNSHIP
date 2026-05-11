@@ -1,0 +1,28 @@
+🚗 AUTOMATED VEHICLE DETECTION SYSTEM 🚗
+
+Excited to share a cutting-edge computer vision application that detects and tracks vehicles in real-time!
+
+This project demonstrates:
+✓ Advanced deep learning-based object detection
+✓ Real-time inference on video streams
+✓ Accurate vehicle localization with bounding boxes
+✓ Scalable deployment architecture
+✓ High-performance detection pipeline
+
+The system achieves precise vehicle localization and can be deployed for:
+• Traffic monitoring & analysis
+• Autonomous vehicle perception
+• Smart parking systems
+• Fleet management & tracking
+
+Built with YOLOv11 (state-of-the-art object detection framework) and trained on custom datasets. The model achieves 72.8% mAP with 100% precision on validation data.
+
+Full video demo showing real-time detection with bounding boxes and technical details in the link below.
+
+#ComputerVision #ObjectDetection #DeepLearning #MachineLearning #IIITH #iHubData #AI #Innovation #YOLO
+
+---
+Video Demo: [INSERT_DEMO_VIDEO_LINK]
+GitHub Repo: [INSERT_REPO_LINK]
+Model: YOLOv11 Nano (Custom Trained)
+---

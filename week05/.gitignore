@@ -1,0 +1,17 @@
+# Large model files
+*.pt
+yolo11n.pt
+
+# Training artifacts and runs
+runs/
+*.pth
+
+# Large dataset folders
+yolo_dataset/images/
+yolo_dataset/labels/
+test_all/
+
+# Temporary files
+__pycache__/
+*.pyc
+.DS_Store
